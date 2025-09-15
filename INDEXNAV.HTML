@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi primera página</title>
+
+    <!-- (intento de logo fallido con mi foto en la pestaña) -->
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <style> 
+        :root {
+            --bg:#1ed846;
+            --fg:#ffffff;
+            --acc:#1ed846; 
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--fg);
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: #111;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            color: #1ed846;
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        nav {
+            margin-top: 0.5rem;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 1rem;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            background: #1f2937;
+            padding: 0.3rem;
+            border-radius: 5px;
+        }
+
+        main {
+            padding: 2rem;
+            max-width: 800px;
+            margin: auto;
+            text-align: center;
+        }
+
+        img {
+            border-radius: 50%;
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            margin-bottom: 1rem;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        ul li {
+            background: rgba(0,0,0,0.2);
+            margin: 0.5rem 0;
+            padding: 0.5rem;
+            border-radius: 10px;
+        }
+
+        iframe {
+            margin-top: 1.5rem;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: #111;
+            color: #aaa;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+
+        /* Botón de WhatsApp improvisado */
+        .whatsapp-btn {
+            display: inline-block;
+            background: #25d366;
+            color: white;
+            padding: 0.7rem 1.2rem;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>Mi primera página</h1>
+    <div class="Barra de navegacion"></div> <!-- Puedes agregar elementos de navegación aquí si lo deseas -->
+    <img src="logo.png" alt="Logo de la pagina" width="60">
+
+    <nav aria-label="principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#cancion">Canción</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+
+<main>
+    <section id="inicio">
+        <img src="../AVANCE PAG WEB/Photo Juan.jpeg" alt="Foto de Juan">
+        <h2>¡Hola! Soy Juan</h2>
+        <p>Aquí algunos datos sobre mí:</p>
+        <ul>
+            <li>🎓 Estudiante de Ingeniería de Sistemas</li>
+            <li>📍 Vivo en Colombia</li>
+            <li>💻 Apasionado por la tecnología</li>
+        </ul>
+    </section>
+
+    <section id="sobre-mi">
+        <h2>Sobre mí</h2>
+        <p>
+            Me apasionan los <strong>negocios</strong>, las <strong>conferencias</strong> y el 
+            <strong>mundo tech</strong>. Actualmente estudio Ingeniería de Sistemas en la CUN, 
+            voy en sexto semestre y también estudio en <strong>Platzi</strong> para reforzar mis habilidades. 
+            Trabajo mientras estudio porque me gusta aprender haciendo.
+        </p>
+    </section>
+
+    <section id="cancion">
+        <h2>Mi canción favorita</h2>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/_Yhyp-_hX2s" 
+        title="Lose Yourself - Eminem" frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen></iframe>
+
+        <p>
+            Esta es mi canción favorita porque me recuerda que las oportunidades no vuelven, 
+            y que debo aprovechar cada momento para crecer, aprender y luchar por mis sueños.
+        </p>
+    </section>
+
+    <!-- intento de tabla explicada en clase -->
+    <div>
+        <table border="1">
+            <caption>Tabla con mi información</caption>
+            <thead>
+                <tr>
+                    <th>Curso</th>
+                    <th>Estado</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Ingeniería de Sistemas</td>
+                    <td>En curso</td>
+                </tr>
+                <tr>
+                    <td>Platzi</td>
+                    <td>Estudiando</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <section id="contacto">
+        <h2>Contáctame</h2>
+        <p>📧 Correo: <a href="mailto:juanpablo03202704@gmail.com">juanpablo03202704@gmail.com</a></p>
+        <p>📱 O escríbeme directamente a WhatsApp:</p>
+        <a class="whatsapp-btn" href="https://wa.me/573008725122" target="_blank">💬 Chatear en WhatsApp</a>
+    </section>
+</main>
+
+<footer>
+    <p>© 2025 Juan - Mi primera página - Gracias: Fredy Giovanni Sierra</p>
+</footer>
+<script>
+</script>
+</body>
+</html>
